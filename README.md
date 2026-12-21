@@ -15,8 +15,7 @@ https://data.cityofnewyork.us/City-Government/2020-Census-Tracts/63ge-mke6/about
 
 U.S. Census Bureau (ACS)
 
-https://data.census.gov/table/ACSDT1Y2022.B03002
-https://data.census.gov/table/ACSDT1Y2025.B19013?q=B19013:+Median+Household+Income+in+the+Past+12+Months+(in+2025+Inflation-Adjusted+Dollars) 
+https://data.census.gov/ 
 
 ### Methods
 
